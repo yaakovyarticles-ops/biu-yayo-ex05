@@ -1,0 +1,268 @@
+[
+  {
+    "clip": "clips/01.mp4",
+    "scene": 0,
+    "time": 0,
+    "duration": 4,
+    "center": [
+      480,
+      270
+    ],
+    "zoom": 1,
+    "description": "סטודיו",
+    "keywords": "studio windows",
+    "shot": "wide"
+  },
+  {
+    "clip": "clips/02.mp4",
+    "scene": 0,
+    "time": 4,
+    "duration": 4,
+    "center": [
+      570,
+      230
+    ],
+    "zoom": 1.16,
+    "description": "אור על הקיר",
+    "keywords": "sunset laptop",
+    "shot": "medium"
+  },
+  {
+    "clip": "clips/03.mp4",
+    "scene": 0,
+    "time": 8,
+    "duration": 4,
+    "center": [
+      690,
+      210
+    ],
+    "zoom": 1.55,
+    "description": "התראות",
+    "keywords": "notification stack",
+    "shot": "medium"
+  },
+  {
+    "clip": "clips/04.mp4",
+    "scene": 1,
+    "time": 12,
+    "duration": 4,
+    "center": [
+      480,
+      270
+    ],
+    "zoom": 1,
+    "description": "התה מגיע",
+    "keywords": "tea on desk",
+    "shot": "wide"
+  },
+  {
+    "clip": "clips/05.mp4",
+    "scene": 1,
+    "time": 16,
+    "duration": 4,
+    "center": [
+      788,
+      333
+    ],
+    "zoom": 2.25,
+    "description": "אדים",
+    "keywords": "steaming tea",
+    "shot": "detail"
+  },
+  {
+    "clip": "clips/06.mp4",
+    "scene": 1,
+    "time": 20,
+    "duration": 4,
+    "center": [
+      500,
+      260
+    ],
+    "zoom": 1.15,
+    "description": "ההמתנה",
+    "keywords": "late afternoon",
+    "shot": "medium"
+  },
+  {
+    "clip": "clips/07.mp4",
+    "scene": 1,
+    "time": 24,
+    "duration": 3,
+    "center": [
+      790,
+      338
+    ],
+    "zoom": 2.5,
+    "description": "התה התקרר",
+    "keywords": "cold tea",
+    "shot": "detail"
+  },
+  {
+    "clip": "clips/08.mp4",
+    "scene": 1,
+    "time": 27,
+    "duration": 5,
+    "center": [
+      480,
+      270
+    ],
+    "zoom": 1,
+    "description": "הסמן מתפצל",
+    "keywords": "cursor to candle",
+    "shot": "wide"
+  },
+  {
+    "clip": "clips/09.mp4",
+    "scene": 2,
+    "time": 32,
+    "duration": 2,
+    "center": [
+      480,
+      220
+    ],
+    "zoom": 1.45,
+    "description": "שתי להבות",
+    "keywords": "two flames",
+    "shot": "medium"
+  },
+  {
+    "clip": "clips/10.mp4",
+    "scene": 2,
+    "time": 34,
+    "duration": 2,
+    "center": [
+      480,
+      270
+    ],
+    "zoom": 1,
+    "description": "חלון הבית",
+    "keywords": "home window",
+    "shot": "wide"
+  },
+  {
+    "clip": "clips/11.mp4",
+    "scene": 2,
+    "time": 36,
+    "duration": 2,
+    "center": [
+      180,
+      260
+    ],
+    "zoom": 2.1,
+    "description": "חלונות העיר",
+    "keywords": "city lights",
+    "shot": "detail"
+  },
+  {
+    "clip": "clips/12.mp4",
+    "scene": 2,
+    "time": 38,
+    "duration": 2,
+    "center": [
+      480,
+      240
+    ],
+    "zoom": 1.35,
+    "description": "הנרות",
+    "keywords": "candlelight",
+    "shot": "medium"
+  },
+  {
+    "clip": "clips/13.mp4",
+    "scene": 2,
+    "time": 40,
+    "duration": 2,
+    "center": [
+      660,
+      230
+    ],
+    "zoom": 1.9,
+    "description": "מבט החוצה",
+    "keywords": "blue hour",
+    "shot": "detail"
+  },
+  {
+    "clip": "clips/14.mp4",
+    "scene": 2,
+    "time": 42,
+    "duration": 2,
+    "center": [
+      480,
+      270
+    ],
+    "zoom": 1,
+    "description": "הבית מחכה",
+    "keywords": "shabbat table",
+    "shot": "wide"
+  },
+  {
+    "clip": "clips/15.mp4",
+    "scene": 3,
+    "time": 44,
+    "duration": 4,
+    "center": [
+      480,
+      310
+    ],
+    "zoom": 1.18,
+    "description": "שתי צלחות",
+    "keywords": "dinner for two",
+    "shot": "medium"
+  },
+  {
+    "clip": "clips/16.mp4",
+    "scene": 3,
+    "time": 48,
+    "duration": 4,
+    "center": [
+      676,
+      320
+    ],
+    "zoom": 2.05,
+    "description": "מזיגה",
+    "keywords": "hot cup",
+    "shot": "detail"
+  },
+  {
+    "clip": "clips/17.mp4",
+    "scene": 3,
+    "time": 52,
+    "duration": 4,
+    "center": [
+      480,
+      270
+    ],
+    "zoom": 1,
+    "description": "שתי כוסות",
+    "keywords": "tea together",
+    "shot": "wide"
+  },
+  {
+    "clip": "clips/18.mp4",
+    "scene": 3,
+    "time": 56,
+    "duration": 4,
+    "center": [
+      480,
+      245
+    ],
+    "zoom": 1.28,
+    "description": "חתימה",
+    "keywords": "evening glow",
+    "shot": "medium"
+  },
+  {
+    "clip": "clips/19.mp4",
+    "scene": 2,
+    "time": 38,
+    "duration": 2,
+    "center": [
+      480,
+      183
+    ],
+    "zoom": 2.3,
+    "description": "להבות בתקריב",
+    "keywords": "candle detail",
+    "shot": "detail"
+  }
+]

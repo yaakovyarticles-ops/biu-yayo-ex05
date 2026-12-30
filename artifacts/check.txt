@@ -1,0 +1,17 @@
+OK    BPM is 120
+OK    17 of 17 cuts sit on a beat
+OK    every slot starts where the previous one ends
+OK    the cutting pace changes during the film
+OK    at least one slot uses a transition that is not a cut
+OK    final.mp4 holds: video, audio
+OK    length is 60.0 s (30-60 needed)
+OK    picture and sound end together (difference 0 ms)
+OK    size is 7 MB (GitHub limit is 100)
+OK    lyrics.srt has 13 subtitles (4 or more needed)
+OK    subtitles are in order and do not overlap
+OK    the last subtitle ends before the film does
+OK    sources.csv: 19 of 19 rows are complete
+OK    README.md has 0 TODO marks left
+OK    README.md shows 7 pictures (3 needed), 0 missing
+
+15 of 15 checks passed. Now watch it with your own eyes.

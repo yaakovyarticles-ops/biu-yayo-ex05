@@ -1,0 +1,10 @@
+OK      ffmpeg
+OK      ffprobe
+OK      git
+OK      ffmpeg can do: transitions between clips (xfade)
+OK      ffmpeg can do: putting a picture on top of the film (overlay)
+OK      ffmpeg can do: animated text (drawtext)
+OK      ffmpeg can do: burning subtitles into the picture (subtitles)
+OK      an agent in the terminal: claude, codex
+
+READY - go to step 2.

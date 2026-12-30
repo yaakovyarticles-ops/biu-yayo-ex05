@@ -1,0 +1,169 @@
+{
+  "fps": 24,
+  "size": "1280x720",
+  "song": "song.mp3",
+  "slots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 4,
+      "clip": "clips/01.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "סטודיו"
+    },
+    {
+      "id": 2,
+      "start": 4,
+      "end": 8,
+      "clip": "clips/02.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "אור על הקיר"
+    },
+    {
+      "id": 3,
+      "start": 8,
+      "end": 12,
+      "clip": "clips/03.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "התראות"
+    },
+    {
+      "id": 4,
+      "start": 12,
+      "end": 16,
+      "clip": "clips/04.mp4",
+      "clip_in": 0,
+      "transition": "dissolve",
+      "why": "התה מגיע"
+    },
+    {
+      "id": 5,
+      "start": 16,
+      "end": 20,
+      "clip": "clips/05.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "אדים"
+    },
+    {
+      "id": 6,
+      "start": 20,
+      "end": 24,
+      "clip": "clips/06.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "ההמתנה"
+    },
+    {
+      "id": 7,
+      "start": 24,
+      "end": 27,
+      "clip": "clips/07.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "התה התקרר"
+    },
+    {
+      "id": 8,
+      "start": 27,
+      "end": 32,
+      "clip": "clips/08.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "הסמן מתפצל"
+    },
+    {
+      "id": 9,
+      "start": 32,
+      "end": 34,
+      "clip": "clips/09.mp4",
+      "clip_in": 0,
+      "transition": "dissolve",
+      "why": "שתי להבות"
+    },
+    {
+      "id": 10,
+      "start": 34,
+      "end": 36,
+      "clip": "clips/10.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "חלון הבית"
+    },
+    {
+      "id": 11,
+      "start": 36,
+      "end": 38,
+      "clip": "clips/11.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "חלונות העיר"
+    },
+    {
+      "id": 12,
+      "start": 38,
+      "end": 40,
+      "clip": "clips/12.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "הנרות"
+    },
+    {
+      "id": 13,
+      "start": 40,
+      "end": 42,
+      "clip": "clips/13.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "מבט החוצה"
+    },
+    {
+      "id": 14,
+      "start": 42,
+      "end": 44,
+      "clip": "clips/14.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "הבית מחכה"
+    },
+    {
+      "id": 15,
+      "start": 44,
+      "end": 48,
+      "clip": "clips/15.mp4",
+      "clip_in": 0,
+      "transition": "dissolve",
+      "why": "שתי צלחות"
+    },
+    {
+      "id": 16,
+      "start": 48,
+      "end": 52,
+      "clip": "clips/16.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "מזיגה"
+    },
+    {
+      "id": 17,
+      "start": 52,
+      "end": 56,
+      "clip": "clips/17.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "שתי כוסות"
+    },
+    {
+      "id": 18,
+      "start": 56,
+      "end": 60,
+      "clip": "clips/18.mp4",
+      "clip_in": 0,
+      "transition": "cut",
+      "why": "חתימה"
+    }
+  ]
+}

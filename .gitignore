@@ -1,0 +1,10 @@
+clips/*
+!clips/.gitkeep
+practice/
+*.tmp.mp4
+__pycache__/
+.env
+
+A.mp3
+rough.mp4
+.DS_Store
