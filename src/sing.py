@@ -123,4 +123,4 @@ if __name__=='__main__':
   y[-480:]*=np.linspace(1,0,480)
   y*=.079/(np.mean(y*y)**.5+1e-8)
   out[j:j+len(y)]=y
- sf.write('vocals.wav',out/np.max(abs(out))*.95,sr)
+ sf.write('guide.wav',out/np.max(abs(out))*.95,sr)

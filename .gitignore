@@ -10,3 +10,5 @@ rough.mp4
 .DS_Store
 .cache/
 src/*.onnx*
+src/guide.wav
+src/vocals-check.wav

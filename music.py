@@ -54,13 +54,17 @@ for name,g in [('A',.8),('song',1.14)]:
  subprocess.run(['ffmpeg','-loglevel','error','-y','-f','f32le','-ar',str(s),'-ac','2','-i','-','-ar','44100','-b:a','192k',name+'.mp3'],input=y.astype('<f4').tobytes(),check=True)
 wave,rate=sf.read('song.mp3')
 # Match the actual kick transient in the encoded mix.
-from scipy.signal import find_peaks
 assert rate==2*s
-corr=correlate(wave[::2].mean(axis=1),kick,mode="valid",method="fft")
-hits=find_peaks(abs(corr),distance=int(.30*s),height=np.max(abs(corr))*.14)[0]
-period=np.median(np.diff(hits))/s
+corr=np.abs(correlate(wave[::2].mean(axis=1),kick,mode='valid',method='fft'))
+# Estimate the repeating pulse from the entire recording. A low vocal can
+# correlate with the kick once, but does not recur at each kick's interval.
+corr-=np.mean(corr)
+ac=correlate(corr,corr,mode='full',method='fft')[len(corr)-1:]
+lo,hi=round(60*s/180),round(60*s/75)
+lag=lo+np.argmax(ac[lo:hi])
+period=lag/s
 bpm=round(60/period)
-print(f'{bpm} BPM, median interval {period:.6f} s, {len(hits)} candidates')
+print(f'{bpm} BPM, repeated interval {period:.6f} s, normalized correlation {ac[lag]/ac[0]:.3f}')
 assert bpm==120
 json.dump(dict(bpm=bpm,beats=[i*60/bpm for i in range(121)]),open('beats.json','w'))
 lines=Path('src/song.txt').read_text().splitlines()
