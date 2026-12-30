@@ -8,3 +8,5 @@ __pycache__/
 A.mp3
 rough.mp4
 .DS_Store
+.cache/
+src/*.onnx*

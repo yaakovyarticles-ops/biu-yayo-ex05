@@ -10,7 +10,7 @@
       "clip": "clips/01.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "סטודיו"
+      "why": "שישי בין ערביים"
     },
     {
       "id": 2,
@@ -19,7 +19,7 @@
       "clip": "clips/02.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "אור על הקיר"
+      "why": "אור על קיר החדר והקלדה"
     },
     {
       "id": 3,
@@ -28,7 +28,7 @@
       "clip": "clips/03.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "התראות"
+      "why": "לקוח נוסף על המסך"
     },
     {
       "id": 4,
@@ -37,7 +37,7 @@
       "clip": "clips/04.mp4",
       "clip_in": 0,
       "transition": "dissolve",
-      "why": "התה מגיע"
+      "why": "יד מושיטה כוס תה"
     },
     {
       "id": 5,
@@ -46,7 +46,7 @@
       "clip": "clips/05.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "אדים"
+      "why": "ממשיכים להקליד עוד דקה"
     },
     {
       "id": 6,
@@ -55,7 +55,7 @@
       "clip": "clips/06.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "ההמתנה"
+      "why": "המבט מתרומם"
     },
     {
       "id": 7,
@@ -64,7 +64,7 @@
       "clip": "clips/07.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "התה התקרר"
+      "why": "הכוס נשארת בלי אדים"
     },
     {
       "id": 8,
@@ -73,7 +73,7 @@
       "clip": "clips/08.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "הסמן מתפצל"
+      "why": "סמן הטקסט מתפצל לשתי להבות"
     },
     {
       "id": 9,
@@ -82,7 +82,7 @@
       "clip": "clips/09.mp4",
       "clip_in": 0,
       "transition": "dissolve",
-      "why": "שתי להבות"
+      "why": "שתי נקודות אור נטמעות בנרות"
     },
     {
       "id": 10,
@@ -91,7 +91,7 @@
       "clip": "clips/10.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "חלון הבית"
+      "why": "חלונות העיר"
     },
     {
       "id": 11,
@@ -100,7 +100,7 @@
       "clip": "clips/11.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "חלונות העיר"
+      "why": "ספירת כניסות למחשב"
     },
     {
       "id": 12,
@@ -109,7 +109,7 @@
       "clip": "clips/19.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "להבות בתקריב"
+      "why": "החלונות מחליפים את הנרות במילה כניסות"
     },
     {
       "id": 13,
@@ -118,7 +118,7 @@
       "clip": "clips/13.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "מבט החוצה"
+      "why": "הבית בשעת הדמדומים"
     },
     {
       "id": 14,
@@ -127,7 +127,7 @@
       "clip": "clips/14.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "הבית מחכה"
+      "why": "אור יחיד"
     },
     {
       "id": 15,
@@ -136,7 +136,7 @@
       "clip": "clips/15.mp4",
       "clip_in": 0,
       "transition": "dissolve",
-      "why": "שתי צלחות"
+      "why": "רגע מוזיקלי לאור נרות"
     },
     {
       "id": 16,
@@ -145,7 +145,7 @@
       "clip": "clips/16.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "מזיגה"
+      "why": "מזיגה של כוס נוספת"
     },
     {
       "id": 17,
@@ -154,7 +154,7 @@
       "clip": "clips/17.mp4",
       "clip_in": 0,
       "transition": "cut",
-      "why": "שתי כוסות"
+      "why": "האדים חוזרים"
     },
     {
       "id": 18,
@@ -162,8 +162,8 @@
       "end": 60,
       "clip": "clips/18.mp4",
       "clip_in": 0,
-      "transition": "cut",
-      "why": "חתימה"
+      "transition": "dissolve",
+      "why": "חתימה על רקע נרות"
     }
   ]
 }

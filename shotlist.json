@@ -1,268 +1,287 @@
 [
   {
     "clip": "clips/01.mp4",
-    "scene": 0,
+    "source": 4377,
     "time": 0,
     "duration": 4,
-    "center": [
-      480,
-      270
-    ],
+    "tail": 0,
+    "source_in": 0,
     "zoom": 1,
-    "description": "סטודיו",
-    "keywords": "studio windows",
+    "x": 0.5,
+    "y": 0.5,
+    "speed": 1,
+    "description": "שישי בין ערביים",
+    "keywords": "neighborhood in a city at dusk",
     "shot": "wide"
   },
   {
     "clip": "clips/02.mp4",
-    "scene": 0,
+    "source": 1735,
     "time": 4,
     "duration": 4,
-    "center": [
-      570,
-      230
-    ],
-    "zoom": 1.16,
-    "description": "אור על הקיר",
-    "keywords": "sunset laptop",
+    "tail": 0,
+    "source_in": 0,
+    "zoom": 1,
+    "x": 0.5,
+    "y": 0.5,
+    "speed": 1,
+    "description": "אור על קיר החדר והקלדה",
+    "keywords": "a developer typing on a laptop top view",
     "shot": "medium"
   },
   {
     "clip": "clips/03.mp4",
-    "scene": 0,
+    "source": 1732,
     "time": 8,
     "duration": 4,
-    "center": [
-      690,
-      210
-    ],
-    "zoom": 1.55,
-    "description": "התראות",
-    "keywords": "notification stack",
-    "shot": "medium"
+    "tail": 0.5,
+    "source_in": 0.2,
+    "zoom": 1.09,
+    "x": 0.54,
+    "y": 0.5,
+    "speed": 1,
+    "description": "לקוח נוסף על המסך",
+    "keywords": "laptop screen showing software code",
+    "shot": "insert"
   },
   {
     "clip": "clips/04.mp4",
-    "scene": 1,
+    "source": 41864,
     "time": 12,
     "duration": 4,
-    "center": [
-      480,
-      270
-    ],
+    "tail": 0,
+    "source_in": 3.35,
     "zoom": 1,
-    "description": "התה מגיע",
-    "keywords": "tea on desk",
-    "shot": "wide"
+    "x": 0.5,
+    "y": 0.6,
+    "speed": 1,
+    "description": "יד מושיטה כוס תה",
+    "keywords": "table of a coffee shop a girl preparing tea",
+    "shot": "close"
   },
   {
     "clip": "clips/05.mp4",
-    "scene": 1,
+    "source": 1735,
     "time": 16,
     "duration": 4,
-    "center": [
-      788,
-      333
-    ],
-    "zoom": 2.25,
-    "description": "אדים",
-    "keywords": "steaming tea",
+    "tail": 0,
+    "source_in": 5.4,
+    "zoom": 1.42,
+    "x": 0.92,
+    "y": 0.9,
+    "speed": 1,
+    "description": "ממשיכים להקליד עוד דקה",
+    "keywords": "a developer typing on a laptop top view",
     "shot": "detail"
   },
   {
     "clip": "clips/06.mp4",
-    "scene": 1,
+    "source": 4377,
     "time": 20,
     "duration": 4,
-    "center": [
-      500,
-      260
-    ],
-    "zoom": 1.15,
-    "description": "ההמתנה",
-    "keywords": "late afternoon",
-    "shot": "medium"
+    "tail": 0,
+    "source_in": 5,
+    "zoom": 1.21,
+    "x": 0.85,
+    "y": 0.71,
+    "speed": 1,
+    "description": "המבט מתרומם",
+    "keywords": "neighborhood in a city at dusk",
+    "shot": "wide"
   },
   {
     "clip": "clips/07.mp4",
-    "scene": 1,
+    "source": 41864,
     "time": 24,
     "duration": 3,
-    "center": [
-      790,
-      338
-    ],
-    "zoom": 2.5,
-    "description": "התה התקרר",
-    "keywords": "cold tea",
+    "tail": 0,
+    "source_in": 4.24,
+    "zoom": 1.24,
+    "x": 0.055,
+    "y": 0.615,
+    "speed": 0.47,
+    "description": "הכוס נשארת בלי אדים",
+    "keywords": "table of a coffee shop a girl preparing tea",
     "shot": "detail"
   },
   {
     "clip": "clips/08.mp4",
-    "scene": 1,
+    "source": 1732,
     "time": 27,
     "duration": 5,
-    "center": [
-      480,
-      270
-    ],
-    "zoom": 1,
-    "description": "הסמן מתפצל",
-    "keywords": "cursor to candle",
-    "shot": "wide"
+    "tail": 0.5,
+    "source_in": 5.15,
+    "zoom": 1.42,
+    "x": 0.73,
+    "y": 0.51,
+    "speed": 1,
+    "description": "סמן הטקסט מתפצל לשתי להבות",
+    "keywords": "laptop screen showing software code",
+    "shot": "insert"
   },
   {
     "clip": "clips/09.mp4",
-    "scene": 2,
+    "source": 3461,
     "time": 32,
     "duration": 2,
-    "center": [
-      480,
-      220
-    ],
-    "zoom": 1.45,
-    "description": "שתי להבות",
-    "keywords": "two flames",
-    "shot": "medium"
+    "tail": 0,
+    "source_in": 7.9,
+    "zoom": 1,
+    "x": 0.5,
+    "y": 0.5,
+    "speed": 1,
+    "description": "שתי נקודות אור נטמעות בנרות",
+    "keywords": "lighting candles in the dark",
+    "shot": "close"
   },
   {
     "clip": "clips/10.mp4",
-    "scene": 2,
+    "source": 4409,
     "time": 34,
     "duration": 2,
-    "center": [
-      480,
-      270
-    ],
+    "tail": 0,
+    "source_in": 1.2,
     "zoom": 1,
-    "description": "חלון הבית",
-    "keywords": "home window",
+    "x": 0.5,
+    "y": 0.5,
+    "speed": 1,
+    "description": "חלונות העיר",
+    "keywords": "modern buildings at dusk",
     "shot": "wide"
   },
   {
     "clip": "clips/11.mp4",
-    "scene": 2,
+    "source": 1735,
     "time": 36,
     "duration": 2,
-    "center": [
-      180,
-      260
-    ],
-    "zoom": 2.1,
-    "description": "חלונות העיר",
-    "keywords": "city lights",
-    "shot": "detail"
+    "tail": 0,
+    "source_in": 11.6,
+    "zoom": 1.24,
+    "x": 0.49,
+    "y": 0.64,
+    "speed": 1,
+    "description": "ספירת כניסות למחשב",
+    "keywords": "a developer typing on a laptop top view",
+    "shot": "medium"
   },
   {
     "clip": "clips/12.mp4",
-    "scene": 2,
+    "source": 3461,
     "time": 38,
     "duration": 2,
-    "center": [
-      480,
-      240
-    ],
-    "zoom": 1.35,
-    "description": "הנרות",
-    "keywords": "candlelight",
-    "shot": "medium"
+    "tail": 0,
+    "source_in": 1,
+    "zoom": 1,
+    "x": 0.5,
+    "y": 0.5,
+    "speed": 1,
+    "description": "חלופת נרות",
+    "keywords": "lighting candles in the dark",
+    "shot": "close"
   },
   {
     "clip": "clips/13.mp4",
-    "scene": 2,
+    "source": 4377,
     "time": 40,
     "duration": 2,
-    "center": [
-      660,
-      230
-    ],
-    "zoom": 1.9,
-    "description": "מבט החוצה",
-    "keywords": "blue hour",
-    "shot": "detail"
+    "tail": 0,
+    "source_in": 19,
+    "zoom": 1.38,
+    "x": 0.97,
+    "y": 0.85,
+    "speed": 1,
+    "description": "הבית בשעת הדמדומים",
+    "keywords": "neighborhood in a city at dusk",
+    "shot": "wide"
   },
   {
     "clip": "clips/14.mp4",
-    "scene": 2,
+    "source": 3458,
     "time": 42,
     "duration": 2,
-    "center": [
-      480,
-      270
-    ],
+    "tail": 0.5,
+    "source_in": 0.5,
     "zoom": 1,
-    "description": "הבית מחכה",
-    "keywords": "shabbat table",
-    "shot": "wide"
+    "x": 0.5,
+    "y": 0.49,
+    "speed": 1,
+    "description": "אור יחיד",
+    "keywords": "candle lighting in the dark",
+    "shot": "close"
   },
   {
     "clip": "clips/15.mp4",
-    "scene": 3,
+    "source": 3438,
     "time": 44,
     "duration": 4,
-    "center": [
-      480,
-      310
-    ],
-    "zoom": 1.18,
-    "description": "שתי צלחות",
-    "keywords": "dinner for two",
-    "shot": "medium"
+    "tail": 0,
+    "source_in": 0,
+    "zoom": 1,
+    "x": 0.5,
+    "y": 0.5,
+    "speed": 1,
+    "description": "רגע מוזיקלי לאור נרות",
+    "keywords": "flames in candles close up",
+    "shot": "extreme close"
   },
   {
     "clip": "clips/16.mp4",
-    "scene": 3,
+    "source": 100252,
     "time": 48,
     "duration": 4,
-    "center": [
-      676,
-      320
-    ],
-    "zoom": 2.05,
-    "description": "מזיגה",
-    "keywords": "hot cup",
-    "shot": "detail"
-  },
-  {
-    "clip": "clips/17.mp4",
-    "scene": 3,
-    "time": 52,
-    "duration": 4,
-    "center": [
-      480,
-      270
-    ],
+    "tail": 0,
+    "source_in": 2.85,
     "zoom": 1,
-    "description": "שתי כוסות",
-    "keywords": "tea together",
-    "shot": "wide"
-  },
-  {
-    "clip": "clips/18.mp4",
-    "scene": 3,
-    "time": 56,
-    "duration": 4,
-    "center": [
-      480,
-      245
-    ],
-    "zoom": 1.28,
-    "description": "חתימה",
-    "keywords": "evening glow",
+    "x": 0.5,
+    "y": 0.5,
+    "speed": 1,
+    "description": "מזיגה של כוס נוספת",
+    "keywords": "pouring tea into a cup on a rustic table setting",
     "shot": "medium"
   },
   {
+    "clip": "clips/17.mp4",
+    "source": 100252,
+    "time": 52,
+    "duration": 4,
+    "tail": 0.5,
+    "source_in": 24.3,
+    "zoom": 1.55,
+    "x": 0.33,
+    "y": 0.28,
+    "speed": 1,
+    "description": "האדים חוזרים",
+    "keywords": "pouring tea into a cup on a rustic table setting",
+    "shot": "close"
+  },
+  {
+    "clip": "clips/18.mp4",
+    "source": 41741,
+    "time": 56,
+    "duration": 4,
+    "tail": 0,
+    "source_in": 6.4,
+    "zoom": 1,
+    "x": 0.5,
+    "y": 0.47,
+    "speed": 1,
+    "description": "חתימה על רקע נרות",
+    "keywords": "very large and very small candles lit in the dark",
+    "shot": "wide"
+  },
+  {
     "clip": "clips/19.mp4",
-    "scene": 2,
+    "source": 4409,
     "time": 38,
     "duration": 2,
-    "center": [
-      480,
-      183
-    ],
-    "zoom": 2.3,
-    "description": "להבות בתקריב",
-    "keywords": "candle detail",
-    "shot": "detail"
+    "tail": 0,
+    "source_in": 14.1,
+    "zoom": 1.35,
+    "x": 0.72,
+    "y": 0.6,
+    "speed": 1,
+    "description": "החלונות מחליפים את הנרות במילה כניסות",
+    "keywords": "modern buildings at dusk",
+    "shot": "architectural detail"
   }
 ]
