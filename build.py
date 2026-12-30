@@ -10,7 +10,7 @@ plan=json.load(open('timeline.json'))
 fps=plan['fps'];slots=plan['slots'];duration=slots[-1]['end']
 size=tuple(map(int,plan['size'].split('x')))
 def writer(filename):
- return sp.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',plan['size'],'-r',str(fps),'-i','-','-i',plan['song'],'-c:a','aac','-b:a','192k','-ar','44100','-c:v','libx264','-threads','4','-preset','veryfast','-crf','17' if filename=='final.mp4' else '22','-pix_fmt','yuv420p','-movflags','+faststart','-t',str(duration),filename],stdin=sp.PIPE)
+ return sp.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',plan['size'],'-r',str(fps),'-i','-','-i',plan['song'],'-af','volume=-2.4dB','-c:a','aac','-b:a','192k','-ar','44100','-c:v','libx264','-threads','4','-preset','veryfast','-crf','17' if filename=='final.mp4' else '22','-pix_fmt','yuv420p','-movflags','+faststart','-t',str(duration),filename],stdin=sp.PIPE)
 def get_frame(reader,slot):
  raw=reader.stdout.read(size[0]*size[1]*3)
  if len(raw)!=size[0]*size[1]*3:raise RuntimeError('Insufficient frames for '+slot['clip'])

@@ -29,7 +29,7 @@ def render(row):
         'eq=contrast=1.04:saturation=1.09,colorbalance=rs=-.025:bs=.035:rh=.075:gh=.012:bh=-.05' if i in (4377,4409) else
         'eq=contrast=1.055:saturation=.92:brightness=-.014,colorbalance=bs=.024:rh=.046:gh=.016:bh=-.043' if i in (100252,41864) else
         'eq=contrast=.976:saturation=.89:brightness=.012,colorbalance=bs=.034')
- if row['time']==24:grade='eq=contrast=1.04:brightness=-.072:saturation=.55,colorbalance=rs=-.035:bs=.08:bh=.03'
+ if row['clip']=='clips/07.mp4':grade='eq=contrast=1.04:brightness=-.072:saturation=.55,colorbalance=rs=-.035:bs=.08:bh=.03'
  f=(f"setpts=(PTS-STARTPTS)/{row['speed']},fps=24,scale={width}:-2:flags=lanczos,"
     f"crop=1280:720:(iw-ow)*{row['x']}:(ih-oh)*{row['y']},setsar=1,{grade},vignette=PI/6")
  n=round(24*(row['duration']+row['tail']))

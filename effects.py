@@ -7,10 +7,11 @@ import numpy as np, json,os,math
 from math import sin,cos,pi
 W,H=1280,720
 ivory=(255,249,235);gold=(255,202,126);black=(4,11,21)
-subs={}
+subs={};ends={}
 for item in Path('lyrics.srt').read_text().strip().split('\n\n'):
  i,span,txt=item.splitlines()
  subs[int(span[6:8])]=txt
+ ends[int(span[6:8])]=float(span.split(' --> ')[1].split(':')[-1].replace(',','.'))
 timing={int(t):z for t,z in json.load(open('src/words.json')).items()}
 def sat(r):return max(0,min(1,r))
 def ease(x):x=sat(x);return x*x*(3-2*x)
@@ -51,15 +52,15 @@ def gradient():
  y=np.linspace(0,1,255)
  return Image.fromarray(np.uint8((.78*(y*y*(3-2*y)))[:,None]*255)).resize((1280,255))
 def lyrics(im,t,st):
- u=t-st; a=min(1,(u+.07)/.16,(4.03-u)/.14)
+ u=t-st; a=min(1,(u+.07)/.16,(ends[st]-t)/.16)
  # Vertical shading avoids opaque caption boxes on the shots.
- im.paste((3,8,17),(0,465,W,H),gradient())
+ im.paste((3,8,17),(0,465,W,H),gradient().point(lambda v:round(v*sat(a))))
  d=ImageDraw.Draw(im,'RGBA');f=font(51,640)
  words=subs[st].split();w=[f.getlength(get_display(word.strip(',')))+(13 if ',' in word else 0) for word in words]
  assert len(w)==len(timing[st])
  gap=14; pos=640+(sum(w)+(len(words)-1)*gap)/2
  for i,(word,length) in enumerate(zip(words,w)):
-  on=timing[st][i];off=timing[st][i+1] if i+1<len(w) else 4.06
+  on=timing[st][i];off=timing[st][i+1] if i+1<len(w) else ends[st]-st
   active=ease((u-on+.09)/.14)*ease((off-u+.05)/.14)
   x=round(pos-length/2)
   # Common baseline for vowels, punctuation and ascenders.
@@ -70,13 +71,13 @@ def lyrics(im,t,st):
    overlay(im,(round(pos-length)+5,xy[1]),',',punct(50),col,a,'ms')
   pos-=length+gap
 def titles(im,t):
- last=t>=56; u=t%4
+ last=t>=52.25; u=t-52.25 if last else t; length=1375/24-52.25 if last else 2.25
  d=ImageDraw.Draw(im,'RGBA')
- d.rectangle((0,0,W,H),alpha((4,9,18),(.54 if last else .41)*min(1,u*3) if last else .42))
- a=ease(u/.5)*ease((4-u)/.5)
- b=ease((u-.15)/.35)*ease((4-u)/.48)
+ d.rectangle((0,0,W,H),alpha((4,9,18),.54*ease(u/.5) if last else .42*ease((length-u)/.5)))
+ a=ease(u/.5)*ease((length-u)/.5)
+ b=ease((u-.15)/.35)*ease((length-u)/.48)
  y=(327 if last else 312)+round(34*(1-a))
- title=subs[56] if last else 'עוד רגע'
+ title=subs[52] if last else 'עוד רגע'
  label(im,640,y,title,92 if last else 161,a,ivory,700,True)
  dist=int(157*ease((u-.08)/.42))
  for side in (-1,1):
@@ -88,9 +89,9 @@ def titles(im,t):
   label(im,526,ty,'יואב הרמתי',36,b,gold,480)
   d.ellipse((637,ty-3,643,ty+3),fill=alpha(gold,b))
  else:label(im,640,ty,'בין שישי לשבת',40,b,gold,480)
- if last and u>3.30:d.rectangle((0,0,W,H),alpha((0,0,0),ease((u-3.3)/.65)))
+ if last and u>length-.75:d.rectangle((0,0,W,H),alpha((0,0,0),ease((u-length+.75)/.70)))
 def notification(im,t):
- u=t-8
+ u=t-4.25
  a=ease((u-.40)/.42)*ease((3.65-u)/.32)
  if a<=0:return
  d=ImageDraw.Draw(im,'RGBA')
@@ -101,7 +102,7 @@ def notification(im,t):
  label(im,x+249,y+37,'הודעה חדשה',24,a,gold,490)
  label(im,x+174,y+86,'אפשר הצעת מחיר?',34,a,ivory,620)
 def clock(im,t):
- u=t-16;a=ease(u/.42)*ease((12-u)/.48)
+ u=t-12.25;a=ease(u/.42)*ease((12-u)/.48)
  d=ImageDraw.Draw(im,'RGBA')
  x,y=102,102
  d.ellipse((x-54,y-54,x+54,y+54),fill=alpha(black,.72*a))
@@ -115,7 +116,7 @@ def clock(im,t):
  d.ellipse((x-3,y-3,x+3,y+3),fill=alpha(gold,a))
 # Advection of vapor over the second cup. The wisps expand and lose density with height.
 def steam(im,t):
- u=t-52;fade=ease(u/.46)*ease((4-u)/.6)
+ u=t-44.25;fade=ease(u/.46)*ease((4-u)/.6)
  screen=Image.new('L',(360,175));d=ImageDraw.Draw(screen)
  for i in range(16):
   phase=i*1.58;lo=80+i*12
@@ -153,7 +154,7 @@ def mono():
  path='/System/Library/Fonts/Menlo.ttc'
  return ImageFont.truetype(path if Path(path).exists() else os.getenv('FONT_MONO','DejaVuSansMono.ttf'),54)
 def split(im,t):
- u=t-27;d=ImageDraw.Draw(im,'RGBA')
+ u=t-23.25;d=ImageDraw.Draw(im,'RGBA')
  disappear=ease((5.5-u)/.43)
  d.rectangle((0,0,W,H),alpha(black,.40*ease(u/.5)*disappear))
  f=mono();typed='window.open()'[:int(max(0,(u-.40)*8.65))]
@@ -188,10 +189,10 @@ def split(im,t):
   spark(im,X,Y,ease((u-2.13)/.42)*disappear,.26+.74*ease((s-.24)/.65),t+side*.74)
 def finish(im,t):
  st=int(t//4)*4
- if t<4 or t>=56:titles(im,t)
- if 8<t<12:notification(im,t)
- if 16<=t<28:clock(im,t)
- if 27<=t<32.5:split(im,t)
- if 52<=t<56:steam(im,t)
- if st in timing:lyrics(im,t,st)
+ if t<2.25 or t>=52.25:titles(im,t)
+ if 4.25<t<8.25:notification(im,t)
+ if 12.25<=t<24.25:clock(im,t)
+ if 23.25<=t<28.75:split(im,t)
+ if 44.25<=t<48.25:steam(im,t)
+ if st in timing and t<ends[st]:lyrics(im,t,st)
  return im

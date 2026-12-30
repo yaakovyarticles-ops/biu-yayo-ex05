@@ -4,8 +4,8 @@ OK    every slot starts where the previous one ends
 OK    the cutting pace changes during the film
 OK    at least one slot uses a transition that is not a cut
 OK    final.mp4 holds: video, audio
-OK    length is 60.0 s (30-60 needed)
-OK    picture and sound end together (difference 0 ms)
+OK    length is 57.3 s (30-60 needed)
+OK    picture and sound end together (difference 6 ms)
 OK    size is 17 MB (GitHub limit is 100)
 OK    lyrics.srt has 13 subtitles (4 or more needed)
 OK    subtitles are in order and do not overlap
